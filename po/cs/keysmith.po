@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: keysmith\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-25 01:20+0000\n"
-"PO-Revision-Date: 2026-09-02 01:19+0200\n"
-"Last-Translator: Libor Filipek <libor.filipek@gmail.com>\n"
+"PO-Revision-Date: 2026-11-27 02:14+0100\n"
+"Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
@@ -176,12 +176,10 @@ msgid "Some accounts failed to load."
 msgstr "Některé účty se nepodařilo načíst."
 
 #: src/contents/ui/AccountsOverview.qml:45
-#, fuzzy, kde-format
-#| msgctxt "Button for removal of a single account"
-#| msgid "Delete account"
+#, kde-format
 msgctxt "@info:placeholder"
 msgid "Filter accounts…"
-msgstr "Smazat účet"
+msgstr "Filtrovat účty…"
 
 #: src/contents/ui/AccountsOverview.qml:178
 #, kde-format
@@ -197,10 +195,9 @@ msgid "Add Account"
 msgstr "Přidat účet"
 
 #: src/contents/ui/AccountsOverview.qml:197
-#, fuzzy, kde-format
-#| msgid "No accounts added"
+#, kde-format
 msgid "No accounts found"
-msgstr "Žádné účty nebyly přidány"
+msgstr "Účty nenalezeny"
 
 #: src/contents/ui/AccountsOverview.qml:258
 #, kde-format
