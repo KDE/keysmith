@@ -175,7 +175,7 @@ msgstr "某些账户加载失败。"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Filter accounts…"
-msgstr ""
+msgstr "过滤账户…"
 
 #: src/contents/ui/AccountsOverview.qml:178
 #, kde-format
@@ -193,7 +193,7 @@ msgstr "添加账户"
 #: src/contents/ui/AccountsOverview.qml:197
 #, kde-format
 msgid "No accounts found"
-msgstr ""
+msgstr "没有找到帐户"
 
 #: src/contents/ui/AccountsOverview.qml:258
 #, kde-format
