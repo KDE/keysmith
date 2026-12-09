@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: keysmith\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-25 01:20+0000\n"
-"PO-Revision-Date: 2026-09-03 02:41+0300\n"
+"PO-Revision-Date: 2026-12-05 14:01+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
 "Language: lt\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n==1 ? 0 : n%10>=2 && (n%100<10 || n"
 "%100>=20) ? 1 : n%10==0 || (n%100>10 && n%100<20) ? 2 : 3);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #: src/app/cli.cpp:134
 #, kde-format
@@ -178,12 +178,10 @@ msgid "Some accounts failed to load."
 msgstr "Nepavyko įkelti tam tikrų paskyrų."
 
 #: src/contents/ui/AccountsOverview.qml:45
-#, fuzzy, kde-format
-#| msgctxt "Button for removal of a single account"
-#| msgid "Delete account"
+#, kde-format
 msgctxt "@info:placeholder"
 msgid "Filter accounts…"
-msgstr "Ištrinti paskyrą"
+msgstr "Filtruoti paskyras…"
 
 #: src/contents/ui/AccountsOverview.qml:178
 #, kde-format
@@ -199,10 +197,9 @@ msgid "Add Account"
 msgstr "Pridėti paskyrą"
 
 #: src/contents/ui/AccountsOverview.qml:197
-#, fuzzy, kde-format
-#| msgid "No accounts added"
+#, kde-format
 msgid "No accounts found"
-msgstr "Nepridėta jokių paskyrų"
+msgstr "Nerasta jokių paskyrų"
 
 #: src/contents/ui/AccountsOverview.qml:258
 #, kde-format
