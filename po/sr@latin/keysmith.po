@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: keysmith\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-25 01:20+0000\n"
-"PO-Revision-Date: 2026-11-19 17:02+0100\n"
+"PO-Revision-Date: 2026-12-11 18:18+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@latin\n"
@@ -177,12 +177,10 @@ msgid "Some accounts failed to load."
 msgstr "Ne mogu da učitam neke naloge."
 
 #: src/contents/ui/AccountsOverview.qml:45
-#, fuzzy, kde-format
-#| msgctxt "Button for removal of a single account"
-#| msgid "Delete account"
+#, kde-format
 msgctxt "@info:placeholder"
 msgid "Filter accounts…"
-msgstr "Obriši nalog"
+msgstr "Filtriraj naloge…"
 
 #: src/contents/ui/AccountsOverview.qml:178
 #, kde-format
@@ -198,10 +196,9 @@ msgid "Add Account"
 msgstr "Dodaj nalog"
 
 #: src/contents/ui/AccountsOverview.qml:197
-#, fuzzy, kde-format
-#| msgid "No accounts added"
+#, kde-format
 msgid "No accounts found"
-msgstr "Nema dodatih naloga"
+msgstr "Nije nađen nijedan nalog"
 
 #: src/contents/ui/AccountsOverview.qml:258
 #, kde-format
