@@ -173,12 +173,10 @@ msgid "Some accounts failed to load."
 msgstr "Niektoré účty sa nepodarilo načítať."
 
 #: src/contents/ui/AccountsOverview.qml:45
-#, fuzzy, kde-format
-#| msgctxt "Button for removal of a single account"
-#| msgid "Delete account"
+#, kde-format
 msgctxt "@info:placeholder"
 msgid "Filter accounts…"
-msgstr "Odstrániť účet"
+msgstr "Filtrovať účty…"
 
 #: src/contents/ui/AccountsOverview.qml:178
 #, kde-format
@@ -194,10 +192,9 @@ msgid "Add Account"
 msgstr "Pridať účet"
 
 #: src/contents/ui/AccountsOverview.qml:197
-#, fuzzy, kde-format
-#| msgid "No accounts added"
+#, kde-format
 msgid "No accounts found"
-msgstr "Žiadne pridané účty"
+msgstr "Nenašli sa žiadne účty"
 
 #: src/contents/ui/AccountsOverview.qml:258
 #, kde-format
