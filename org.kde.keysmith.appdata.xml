@@ -31,6 +31,7 @@
   <name xml:lang="ka">Keysmith</name>
   <name xml:lang="ko">Keysmith</name>
   <name xml:lang="lt">Keysmith</name>
+  <name xml:lang="lv">Keysmith</name>
   <name xml:lang="nl">Keysmith</name>
   <name xml:lang="nn">Keysmith</name>
   <name xml:lang="pa">ਕੀ-ਸਮਿੱਥ</name>
@@ -94,6 +95,7 @@
   <summary xml:lang="ka">2FA კოდის გენერატორი Plasma-ის მობილური და კომპიუტერის ვერსიებისთვის</summary>
   <summary xml:lang="ko">Plasma 모바일과 데스크톱용 2단계 인증 코드 생성기</summary>
   <summary xml:lang="lt">Dviejų faktorių kodų generatorius, skirtas Plasma mobiliesiems ir darbalaukiams</summary>
+  <summary xml:lang="lv">Divfaktoru kodu ģenerators Plasma Mobile un darbvirsmai</summary>
   <summary xml:lang="nl">Twee-factor codegenerator voor Plasma Mobile en Bureaublad</summary>
   <summary xml:lang="nn">Tofaktors kodegenerator for Plasma Mobile og Desktop</summary>
   <summary xml:lang="pa">ਪਲਾਜ਼ਮਾ ਮੋਬਾਈਲ ਤੇ ਡੈਸਕਟਾਪ ਲਈ ਦੋ-ਪੜਾਵੀ ਕੋਡ ਤਿਆਰ ਕਰਤਾ</summary>
@@ -141,6 +143,7 @@
     <p xml:lang="ka">Keysmith-ი თქვენი 2FA -სთვის კოდებს აგენერირებს</p>
     <p xml:lang="ko">Keysmith는 2단계 인증(2FA) 토큰을 생성합니다</p>
     <p xml:lang="lt">Keysmith generuoja prieigos raktus, skirtus dviejų faktorių (2FA) prisijungimams</p>
+    <p xml:lang="lv">Keysmith ģenerē kodus divfaktoru pieteikšanās (2FA) vajadzībām</p>
     <p xml:lang="nl">Keysmith genereert tokens voor uw twee-factor aanmeldingen (2FA)</p>
     <p xml:lang="nn">Keysmith lagar pollettar for tofaktor­basert pålogging (2FA)</p>
     <p xml:lang="pa">Keysmith ਤੁਹਾਡੇ ਦੋ ਪੜਾਵੀਂ ਲਾਗਇਨਾਂ (2FA) ਲਈ ਟੋਕਨ ਤਿਆਰ ਕਰਦੀ ਹੈ</p>
@@ -185,6 +188,7 @@
       <li xml:lang="ka">დროით და ჰეშით გენერირებული OTP</li>
       <li xml:lang="ko">시간과 해시 기반 OTP</li>
       <li xml:lang="lt">Laiku ir maiša grįsti vienkartiniai slaptažodžiai</li>
+      <li xml:lang="lv">Laikā un jaucējfunkcijā balstīti OTP</li>
       <li xml:lang="nl">Op tijd en hash gebaseerde OTP</li>
       <li xml:lang="nn">Tids- og hash-basert OTP</li>
       <li xml:lang="pa">ਸਮਾਂ ਤੇ ਹੈਸ਼-ਅਧਾਰਿਤ OTP</li>
@@ -233,6 +237,7 @@
       <caption xml:lang="ka">Keysmith</caption>
       <caption xml:lang="ko">Keysmith</caption>
       <caption xml:lang="lt">Keysmith</caption>
+      <caption xml:lang="lv">Keysmith</caption>
       <caption xml:lang="nl">Keysmith</caption>
       <caption xml:lang="nn">Keysmith</caption>
       <caption xml:lang="pa">ਕੀ-ਸਮਿੱਥ</caption>
@@ -335,6 +340,7 @@
           <li xml:lang="ka">ზოგადი კოდის გაუმჯობესება და შეცდომების გასწორება</li>
           <li xml:lang="ko">일반 코드 개선과 버그 수정</li>
           <li xml:lang="lt">Bendri kodo patobulinimai ir klaidų pataisymai</li>
+          <li xml:lang="lv">Vispārēji koda uzlabojumi un kļūdu labojumi</li>
           <li xml:lang="nl">Algemene verbeteringen aan de code en reparatie van fouten</li>
           <li xml:lang="nn">Generelle kodeforbetringar og feilrettingar</li>
           <li xml:lang="pt-BR">Melhorias gerais no código e correção de bugs</li>
@@ -375,6 +381,7 @@
           <li xml:lang="ka">შემცირდა მთავარი ფანჯრის ნაგულისხმევი ზომა</li>
           <li xml:lang="ko">주 창 기본 크기 축소</li>
           <li xml:lang="lt">Sumažintas numatytasis pagrindinio lango dydis</li>
+          <li xml:lang="lv">Samazināts galvenā loga noklusējuma izmērs</li>
           <li xml:lang="nl">Standaard grootte van hoofdvenster verminderen</li>
           <li xml:lang="nn">Redusert storleik på hovudvindauget</li>
           <li xml:lang="pt-BR">Redução do tamanho padrão da janela principal</li>
@@ -406,6 +413,7 @@
           <li xml:lang="ka">გაშვებისას ფოკუსის ნაგულისხმევად პაროლის ველზე დაყენება</li>
           <li xml:lang="ko">실행할 때 기본값으로 암호 필드에 포커스 맞추기</li>
           <li xml:lang="lt">Paleidimo metu pagal numatymą fokusuojamas slaptažodžio laukas</li>
+          <li xml:lang="lv">Palaižot pēc noklusējuma fokusēts paroles lauks</li>
           <li xml:lang="nl">Standaard op wachtwoordveld focussen bij opstarten</li>
           <li xml:lang="nn">Automatisk fokus på passordfeltet ved oppstart</li>
           <li xml:lang="pt-BR">Ao iniciar o aplicativo, o campo de senha fica em foco por padrão</li>
@@ -450,6 +458,7 @@
         <p xml:lang="ka">გამოშვება Plasma Mobile Gear 21.06</p>
         <p xml:lang="ko">Plasma 모바일 기어 21.06 릴리스</p>
         <p xml:lang="lt">Plasma Mobile Gear 21.06 laida</p>
+        <p xml:lang="lv">Plasma Mobile Gear 21.06 laidiens</p>
         <p xml:lang="nl">Plasma Mobile Gear 21.06 uitgave</p>
         <p xml:lang="nn">Plasma Mobile Gear 21.06-utgåve</p>
         <p xml:lang="pt-BR">Lançamento do Plasma Mobile Gear 21.06</p>
@@ -481,6 +490,7 @@
           <li xml:lang="ka">ანგარიშის გამომცემლის თვისების საბაზისო მხარდაჭერა keysmith-ში</li>
           <li xml:lang="ko">Keysmith의 계정 발급자 속성 기본 지원</li>
           <li xml:lang="lt">Bazinis paskyros leidėjo savybės palaikymas programoje Keysmith</li>
+          <li xml:lang="lv">Pamata atbalsts konta izdevēja īpašībai Keysmith</li>
           <li xml:lang="nl">Basis ondersteuning voor eigenschap van uitgever van account in keysmith</li>
           <li xml:lang="nn">Grunnleggjande støte for kontoutferdar-eigenskapen i keysmith</li>
           <li xml:lang="pt-BR">Suporte básico para a propriedade do emissor da conta no keysmith</li>
@@ -511,6 +521,7 @@
           <li xml:lang="ka">გამომცემლის მორგების მხარდაჭერა ახალი ანგარიშის დამატებისას</li>
           <li xml:lang="ko">새 계정을 추가할 때 발급자 설정 지원 추가</li>
           <li xml:lang="lt">Leidėjo konfigūravimo palaikymas, kai pridedama nauja paskyra</li>
+          <li xml:lang="lv">Atbalsts izdevēja konfigurēšanai, pievienojot jaunu kontu</li>
           <li xml:lang="nl">Ondersteuning voor configureren van uitgever van account bij toevoegen van nieuw account</li>
           <li xml:lang="nn">Støtte for oppsett av utferdar ved opprettning av ny konto</li>
           <li xml:lang="pt-BR">Suporte para configuração da entidade emissora ao adicionar uma nova conta</li>
@@ -541,6 +552,7 @@
           <li xml:lang="ka">HOTP/TOTP ტოკენის დამატებითი დეტალების მორგების მხარდაჭერა</li>
           <li xml:lang="ko">고급 HOTP/TOTP 토큰 정보 설정 지원</li>
           <li xml:lang="lt">Palaikomas išsamesnės informacijos apie išplėstinius HOTP/TOTP prieigos raktus konfigūravimas</li>
+          <li xml:lang="lv">Atbalsts HOTP/TOTP koda papildu iestatījumu konfigurēšanai</li>
           <li xml:lang="nl">Ondersteuning voor het configureren van geavanceerde HOTP/TOTP-tokendetails</li>
           <li xml:lang="nn">Støtte for oppsett av avanserte HOTP/TOTP-pollettdetaljar</li>
           <li xml:lang="pt-BR">Suporte para configuração de detalhes avançados de tokens HOTP/TOTP</li>
@@ -571,6 +583,7 @@
           <li xml:lang="ka">შემცირდა დაყოვნება ტოკენების თავიდან გამოთვლისას</li>
           <li xml:lang="ko">토큰을 다시 계산할 때 지연 시간 감소</li>
           <li xml:lang="lt">Sumažinta delsa, kai prieigos raktus</li>
+          <li xml:lang="lv">Samazināta aizture, atkārtoti aprēķinot kodus</li>
           <li xml:lang="nl">Verminder de latentie bij het opnieuw berekenen van tokens</li>
           <li xml:lang="nn">Redusert ventetid ved utrekning av pollettar på nytt</li>
           <li xml:lang="pt-BR">Redução da latência ao recalcular tokens</li>
@@ -601,6 +614,7 @@
           <li xml:lang="ka">დაემატა otpauth:// ტიპის URI-ის დამუშავების მხარდაჭერა</li>
           <li xml:lang="ko">기본적인 otpauth:// URI 처리 지원 추가</li>
           <li xml:lang="lt">Pridėtas bazinis otpauth:// URI nagrinėjimo palaikymas</li>
+          <li xml:lang="lv">Pievienots pamata atbalsts otpauth:// URI parsēšanai</li>
           <li xml:lang="nl">Voeg basisondersteuning toe voor het ontleden van otpauth:// URI's</li>
           <li xml:lang="nn">Lagt til grunnleggjande støtte for tolking av otpauth://-adresser</li>
           <li xml:lang="pt-BR">Adicionado suporte básico para análise de URI otpauth://</li>
@@ -631,6 +645,7 @@
           <li xml:lang="ka">otpauth:// URI-ის ბრძანების სტრიქონიდან მიღების დაშვება</li>
           <li xml:lang="ko">명령행에서 otpauth:// URI 처리 허용</li>
           <li xml:lang="lt">Leidžiama priimti otpauth:// URI iš komandų eilutės</li>
+          <li xml:lang="lv">Ļauj pieņemt otpauth:// URI no komandrindas</li>
           <li xml:lang="nl">Sta toe dat otpauth:// URI's vanaf de commandoregel worden geaccepteerd</li>
           <li xml:lang="nn">Gjort det mogleg å godta otpauth://-adresser frå kommandolinja</li>
           <li xml:lang="pt-BR">Permite aceitar o URI otpauth:// da linha de comando</li>
@@ -661,6 +676,7 @@
           <li xml:lang="ka">დაემატა აღდგენის გვერდი, როცა აღმოჩნდება, რომ ანგარიში მისი დამატებისას უკვე არსებობდა</li>
           <li xml:lang="ko">계정을 추가할 때 이미 사용 중인 것으로 판단되었을 때 계정 복구 페이지 추가</li>
           <li xml:lang="lt">Pridėtas atkūrimo puslapis, kai pridedant paskyrą pasirodo, jog ji jau yra naudojama</li>
+          <li xml:lang="lv">Pievienota lapa atkopšanai, ja pievienošanas laikā izrādās, ka konts jau tiek lietots</li>
           <li xml:lang="nl">Voeg een herstelpagina toe voor het geval blijkt dat het account al in gebruik is tijdens het toevoegen</li>
           <li xml:lang="nn">Lagt til side for gjenoppretting når kontoen finst frå før samtidig som ein prøver å leggja han til</li>
           <li xml:lang="pt-BR">Adicionada uma página para recuperação de conta caso ela já esteja em uso durante o processo de cadastro</li>
@@ -691,6 +707,7 @@
           <li xml:lang="ka">დაემატა ანგარიშის დამატების ფორმის მოცილების/გაუქმების ქმედებები</li>
           <li xml:lang="ko">계정 추가 양식의 취소 동작 추가</li>
           <li xml:lang="lt">Pridėti veiksmai, skirti atmesti/nutraukti paskyros pridėjimo formą</li>
+          <li xml:lang="lv">Pievienotas darbības konta pievienošanas veidlapas atmešanai/atcelšanai</li>
           <li xml:lang="nl">Voeg acties toe om een ​​formulier voor het toevoegen van een account te sluiten/annuleren</li>
           <li xml:lang="nn">Lagt til handlingar for å avbryta kontoregistrering</li>
           <li xml:lang="pt-BR">Adicionadas ações para fechar/cancelar um formulário de adição de conta</li>
@@ -721,6 +738,7 @@
           <li xml:lang="ka">პასუხი D-Bus-ით აქტივაციაზე. საშუალებას გაძლევთ, გაიხსნას keysmith, თუ ის უკვე გაშვებულია</li>
           <li xml:lang="ko">D-Bus 활성화에 응답, Keysmith가 이미 실행 중일 때 열기 허용</li>
           <li xml:lang="lt">Atsakas į D-Bus aktyvavimą, leidžia atverti Keysmith programą, kai ji jau paleista</li>
+          <li xml:lang="lv">Reaģē uz D-Bus aktivizēšanu; ļauj atvērt Keysmith, ja tas jau darbojas</li>
           <li xml:lang="nl">Reageert op D-Bus-activering, waardoor Keysmith geopend kan worden terwijl het programma al actief is.</li>
           <li xml:lang="nn">Svar på D-Bus-aktivering, slik at ein kan opna keysmith når programmet alt køyrer</li>
           <li xml:lang="pt-BR">Responde à ativação do D-Bus, permitindo abrir o keysmith mesmo quando ele já estiver em execução</li>
