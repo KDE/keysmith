@@ -1,0 +1,600 @@
+# Latvian translation for keysmith.
+# This file is distributed under the same license as the keysmith package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: keysmith\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-25 01:20+0000\n"
+"PO-Revision-Date: 2026-12-16 09:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#: src/app/cli.cpp:134
+#, kde-format
+msgctxt "@info (<uri> placeholder)"
+msgid ""
+"Optional account to add, formatted as otpauth:// URI (e.g. from a QR code)"
+msgstr ""
+"Neobligāts pievienojamais konts, formatēts kā otpauth:// URI (piem., no QR "
+"koda)"
+
+#: src/app/flows_p.cpp:111 src/app/flows_p.cpp:285
+#, kde-format
+msgctxt "@title:window"
+msgid "Invalid account"
+msgstr "Nederīgs konts"
+
+#: src/app/flows_p.cpp:112
+#, kde-format
+msgctxt "@info:label"
+msgid ""
+"The account you are trying to add is invalid. You can either quit the app, "
+"or continue without adding the account."
+msgstr ""
+"Konts, ko mēģināt pievienot, ir nederīgs. Varat iziet no lietotnes vai "
+"turpināt, nepievienojot kontu."
+
+#: src/app/flows_p.cpp:286
+#, kde-format
+msgctxt "@info:label"
+msgid ""
+"The account you are trying to add is invalid. Continue without adding the "
+"account."
+msgstr ""
+"Konts, ko mēģināt pievienot, ir nederīgs. Turpiniet, nepievienojot kontu."
+
+#: src/contents/ui/AccountEntryViewBase.qml:35
+#, kde-format
+msgctxt "Details dialog title: %1 is the name of the account"
+msgid "Details of account: %1"
+msgstr "Konta informācija: %1"
+
+#: src/contents/ui/AccountEntryViewBase.qml:42
+#, kde-format
+msgid "Name:"
+msgstr "Nosaukums:"
+
+#: src/contents/ui/AccountEntryViewBase.qml:49
+#, kde-format
+msgid "Issuer:"
+msgstr "Izdevējs:"
+
+#: src/contents/ui/AccountEntryViewBase.qml:56
+#, kde-format
+msgid "Mode:"
+msgstr "Režīms:"
+
+#: src/contents/ui/AccountEntryViewBase.qml:57
+#, kde-format
+msgctxt "Mode of 2fa"
+msgid "HOTP"
+msgstr "HOTP"
+
+#: src/contents/ui/AccountEntryViewBase.qml:57
+#, kde-format
+msgctxt "Mode of 2fa"
+msgid "TOTP"
+msgstr "TOTP"
+
+#: src/contents/ui/AccountEntryViewBase.qml:63
+#, kde-format
+msgid "Epoch:"
+msgstr "Epoha:"
+
+#: src/contents/ui/AccountEntryViewBase.qml:70
+#, kde-format
+msgid "Time Step:"
+msgstr "Laika solis:"
+
+#: src/contents/ui/AccountEntryViewBase.qml:77
+#, kde-format
+msgid "Offset:"
+msgstr "Nobīde:"
+
+#: src/contents/ui/AccountEntryViewBase.qml:84
+#, kde-format
+msgid "Token Length:"
+msgstr "Koda garums:"
+
+#: src/contents/ui/AccountEntryViewBase.qml:91
+#, kde-format
+msgid "Hash:"
+msgstr "Jaucējalgoritms:"
+
+#: src/contents/ui/AccountEntryViewBase.qml:100
+#, kde-format
+msgctxt "Confirm dialog title: %1 is the name of the account to remove"
+msgid "Removing account: %1"
+msgstr "Konta izņemšana: %1"
+
+#: src/contents/ui/AccountEntryViewBase.qml:105
+#, kde-format
+msgid ""
+"<p><ul><li>Account name: %1</li><li>Account issuer: %2</li></ul></"
+"p><p>Removing this account from Keysmith will not disable two-factor "
+"authentication (2FA). Make sure you can still access your account without "
+"using Keysmith before proceeding:</p><ul><li>Make sure you have another 2FA "
+"app set up for your account, or:</li><li>Make sure you have recovery codes "
+"for your account, or:</li><li>Disable two-factor authentication on your "
+"account</li></ul>"
+msgstr ""
+"<p><ul><li>Konta nosaukums: %1</li><li>Konta izdevējs: %2</li></ul></"
+"p><p>Izņemot šo kontu no Keysmith, divfaktoru autentifikācija (2FA) netiks "
+"izslēgta. Pirms turpināt, pārliecinieties, ka joprojām varat piekļūt savam "
+"kontam bez Keysmith:</p><ul><li>pārliecinieties, ka kontam ir iestatīta cita "
+"2FA lietotne, vai</li><li>pārliecinieties, ka jums ir konta atkopšanas kodi, "
+"vai</li><li>izslēdziet kontam divfaktoru autentifikāciju</li></ul>"
+
+#: src/contents/ui/AccountEntryViewBase.qml:116
+#, kde-format
+msgctxt "Button confirming account removal"
+msgid "Delete Account"
+msgstr "Dzēst kontu"
+
+#: src/contents/ui/AccountEntryViewBase.qml:134
+#, kde-format
+msgctxt "Notification shown in a passive notification"
+msgid "Token copied to clipboard!"
+msgstr "Kods nokopēts starpliktuvē!"
+
+#: src/contents/ui/AccountNameForm.qml:81
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Account name:"
+msgstr "Konta nosaukums:"
+
+#: src/contents/ui/AccountNameForm.qml:100
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Account issuer:"
+msgstr "Konta izdevējs:"
+
+#: src/contents/ui/AccountsOverview.qml:23
+#, kde-format
+msgctxt "@title:window"
+msgid "Accounts"
+msgstr "Konti"
+
+#: src/contents/ui/AccountsOverview.qml:27
+#, kde-format
+msgctxt "generic error shown when adding or updating an account failed"
+msgid "Failed to update accounts"
+msgstr "Neizdevās atjaunināt kontus"
+
+#: src/contents/ui/AccountsOverview.qml:28
+#, kde-format
+msgctxt "error message shown when loading accounts from storage failed"
+msgid "Some accounts failed to load."
+msgstr "Dažus kontus neizdevās ielādēt."
+
+#: src/contents/ui/AccountsOverview.qml:45
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Filter accounts…"
+msgstr "Filtrēt kontus…"
+
+#: src/contents/ui/AccountsOverview.qml:178
+#, kde-format
+msgid "No accounts added"
+msgstr "Nav pievienotu kontu"
+
+#: src/contents/ui/AccountsOverview.qml:183
+#, kde-format
+msgctxt ""
+"@action:button add new account, shown instead of overview list when no "
+"accounts have been added yet"
+msgid "Add Account"
+msgstr "Pievienot kontu"
+
+#: src/contents/ui/AccountsOverview.qml:197
+#, kde-format
+msgid "No accounts found"
+msgstr "Neviens konts nav atrasts"
+
+#: src/contents/ui/AccountsOverview.qml:258
+#, kde-format
+msgctxt "@action:button add new account, shown in toolbar"
+msgid "Add"
+msgstr "Pievienot"
+
+#: src/contents/ui/AccountsOverview.qml:271
+#, kde-format
+msgctxt "@action:button import accounts, shown in toolbar"
+msgid "Import"
+msgstr "Importēt"
+
+#: src/contents/ui/AccountsOverview.qml:284
+#, kde-format
+msgctxt ""
+"@action:button import an account by scanning a QR code, shown in toolbar"
+msgid "Scan QR Code"
+msgstr "Skenēt QR kodu"
+
+#: src/contents/ui/AddAccount.qml:22
+#, kde-format
+msgctxt "@title:window"
+msgid "Add new account"
+msgstr "Pievienot jaunu kontu"
+
+#: src/contents/ui/AddAccount.qml:50
+#, kde-format
+msgctxt "@action:button cancel and dismiss the add account form"
+msgid "Cancel"
+msgstr "Atcelt"
+
+#: src/contents/ui/AddAccount.qml:57
+#, kde-format
+msgctxt "@action:button Dismiss the error page and quit Keysmith"
+msgid "Quit"
+msgstr "Iziet"
+
+#: src/contents/ui/AddAccount.qml:66
+#, kde-format
+msgctxt "@action:button"
+msgid "Add"
+msgstr "Pievienot"
+
+#: src/contents/ui/AddAccount.qml:86
+#, kde-format
+msgctxt "@label:chooser"
+msgid "Account type:"
+msgstr "Konta tips:"
+
+#: src/contents/ui/AddAccount.qml:95
+#, kde-format
+msgctxt "@option:radio"
+msgid "Time-based OTP"
+msgstr "Laikā balstīts OTP"
+
+#: src/contents/ui/AddAccount.qml:106
+#, kde-format
+msgctxt "@option:radio"
+msgid "Hash-based OTP"
+msgstr "Jaucējfunkcijā balstīts OTP"
+
+#: src/contents/ui/AddAccount.qml:118
+#, kde-format
+msgid "Token secret"
+msgstr "Koda noslēpums"
+
+#: src/contents/ui/AddAccount.qml:120
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Secret key:"
+msgstr "Slepenā atslēga:"
+
+#: src/contents/ui/AddAccount.qml:139
+#, kde-format
+msgctxt "Button to reveal form for configuring additional token details"
+msgid "Details"
+msgstr "Sīkāka informācija"
+
+#: src/contents/ui/AddAccount.qml:147
+#, kde-format
+msgctxt "@title:group"
+msgid "HOTP Details:"
+msgstr "HOTP sīkāka informācija:"
+
+#: src/contents/ui/AddAccount.qml:160
+#, kde-format
+msgctxt "@label"
+msgid "TOTP Details:"
+msgstr "TOTP sīkāka informācija:"
+
+#: src/contents/ui/ErrorPage.qml:34
+#, kde-format
+msgctxt "@action:button Button to dismiss the error page"
+msgid "Continue"
+msgstr "Turpināt"
+
+#: src/contents/ui/ErrorPage.qml:41
+#, kde-format
+msgctxt "@action:button Dismiss the error page and quit Keysmtih"
+msgid "Quit"
+msgstr "Iziet"
+
+#: src/contents/ui/HOTPAccountEntryView.qml:19
+#: src/contents/ui/TOTPAccountEntryView.qml:23
+#, kde-format
+msgctxt "Button to show details of a single account"
+msgid "Show details"
+msgstr "Rādīt sīkāku informāciju"
+
+#: src/contents/ui/HOTPAccountEntryView.qml:28
+#: src/contents/ui/TOTPAccountEntryView.qml:34
+#, kde-format
+msgctxt "Button for removal of a single account"
+msgid "Delete account"
+msgstr "Dzēst kontu"
+
+#: src/contents/ui/HOTPDetailsForm.qml:27
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Counter:"
+msgstr "Skaitītājs:"
+
+#: src/contents/ui/HOTPDetailsForm.qml:48
+#: src/contents/ui/TOTPDetailsForm.qml:67
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Token length:"
+msgstr "Koda garums:"
+
+#: src/contents/ui/HOTPDetailsForm.qml:63
+#, kde-format
+msgctxt "@option:check"
+msgid "Add checksum digit"
+msgstr "Pievienot kontrolciparu"
+
+#: src/contents/ui/HOTPDetailsForm.qml:75
+#, kde-format
+msgctxt "@option:check"
+msgid "Use custom truncation offset"
+msgstr "Lietot pielāgotu saīsināšanas nobīdi"
+
+#: src/contents/ui/HOTPDetailsForm.qml:89
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Truncation offset:"
+msgstr "Saīsināšanas nobīde:"
+
+#: src/contents/ui/ImportAccount.qml:21
+#, kde-format
+msgctxt "@title:window"
+msgid "Import Accounts"
+msgstr "Importēt kontus"
+
+#: src/contents/ui/ImportAccount.qml:57
+#, kde-format
+msgid "Import format"
+msgstr "Importa formāts"
+
+#. i18n strings
+#: src/contents/ui/ImportAccount.qml:63
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "andOTP Encrypted JSON"
+msgstr "andOTP šifrēts JSON"
+
+#: src/contents/ui/ImportAccount.qml:64
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "andOTP Plain JSON"
+msgstr "andOTP vienkāršs JSON"
+
+#. i18nc("@item:inlistbox", "Aegis Encrypted JSON"), value: Models.ValidatedImportInput.AegisEncryptedJSON});
+#: src/contents/ui/ImportAccount.qml:66
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Aegis Plain JSON"
+msgstr "Aegis vienkāršs JSON"
+
+#: src/contents/ui/ImportAccount.qml:67
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "FreeOTP URIs"
+msgstr "FreeOTP URI"
+
+#: src/contents/ui/ImportAccount.qml:68
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "SailOTP manually decrypted JSON"
+msgstr "SailOTP ar roku atšifrēts JSON"
+
+#: src/contents/ui/ImportAccount.qml:84
+#, kde-format
+msgctxt "@label:chooser"
+msgid "Backup file:"
+msgstr "Rezerves kopijas datne:"
+
+#: src/contents/ui/ImportAccount.qml:87
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No file selected"
+msgstr "Nav atlasīta neviena datne"
+
+#: src/contents/ui/ImportAccount.qml:91
+#, kde-format
+msgctxt "@title:window"
+msgid "Select file"
+msgstr "Izvēlieties datni"
+
+#: src/contents/ui/ImportAccount.qml:105
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Decryption password"
+msgstr "Atšifrēšanas parole"
+
+#: src/contents/ui/ImportAccount.qml:107 src/contents/ui/UnlockAccounts.qml:49
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Password:"
+msgstr "Parole:"
+
+#: src/contents/ui/ImportAccount.qml:118
+#, kde-format
+msgctxt "@action:button"
+msgid "Import"
+msgstr "Importēt"
+
+#: src/contents/ui/KeysmithGlobalDrawer.qml:12
+#: src/contents/ui/KeysmithGlobalDrawer.qml:15
+#, kde-format
+msgid "About Keysmith"
+msgstr "Par Keysmith"
+
+#: src/contents/ui/QRScanPage.qml:22
+#, kde-format
+msgctxt "@title"
+msgid "Scan a QR code"
+msgstr "Skenēt QR kodu"
+
+#: src/contents/ui/QRScanPage.qml:34
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Select Camera"
+msgstr "Izvēlēties kameru"
+
+#: src/contents/ui/QRScanPage.qml:45
+#, kde-format
+msgctxt "@title:dialog"
+msgid "Select Camera"
+msgstr "Izvēlieties kameru"
+
+#: src/contents/ui/QRScanPage.qml:64
+#, kde-format
+msgctxt "@action:button"
+msgid "Close"
+msgstr "Aizvērt"
+
+#: src/contents/ui/RenameAccount.qml:17
+#, kde-format
+msgctxt "@title:window"
+msgid "Rename account to add"
+msgstr "Pārdēvēt pievienojamo kontu"
+
+#: src/contents/ui/RenameAccount.qml:35
+#, kde-format
+msgctxt ""
+"@info:label Keysmith received an account to add via URI on e.g. commandline "
+"which is already in use"
+msgid ""
+"Another account with the same name already exists. Please correct the name "
+"or issuer for the new account."
+msgstr ""
+"Cits konts ar tādu pašu nosaukumu jau eksistē. Labojiet jaunā konta "
+"nosaukumu vai izdevēju."
+
+#: src/contents/ui/RenameAccount.qml:49
+#, kde-format
+msgctxt "@action:button cancel and dismiss the rename account form"
+msgid "Cancel"
+msgstr "Atcelt"
+
+#: src/contents/ui/RenameAccount.qml:56
+#, kde-format
+msgid "Add"
+msgstr "Pievienot"
+
+#: src/contents/ui/SetupPassword.qml:21 src/contents/ui/UnlockAccounts.qml:21
+#, kde-format
+msgctxt "@title:window"
+msgid "Password"
+msgstr "Parole"
+
+#: src/contents/ui/SetupPassword.qml:27
+#, kde-format
+msgid "Failed to set up your password"
+msgstr "Neizdevās iestatīt paroli"
+
+#: src/contents/ui/SetupPassword.qml:42
+#, kde-format
+msgid "Choose a password to protect your accounts"
+msgstr "Izvēlieties paroli kontu aizsardzībai"
+
+#: src/contents/ui/SetupPassword.qml:48
+#, kde-format
+msgctxt "@label:textbox"
+msgid "New Password:"
+msgstr "Jaunā parole:"
+
+#: src/contents/ui/SetupPassword.qml:61
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Verify password:"
+msgstr "Apstipriniet paroli:"
+
+#: src/contents/ui/SetupPassword.qml:72
+#, kde-format
+msgctxt "@action:button"
+msgid "Apply"
+msgstr "Lietot"
+
+#: src/contents/ui/TokenEntryViewLabels.qml:43
+#, kde-format
+msgctxt "placeholder text if no token is available"
+msgid "(refresh)"
+msgstr "(atsvaidzināt)"
+
+#: src/contents/ui/TOTPDetailsForm.qml:27
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Timer:"
+msgstr "Taimeris:"
+
+#: src/contents/ui/TOTPDetailsForm.qml:45
+#, kde-format
+msgctxt ""
+"@label:textbox Start a timer at a specific point in time given in the textbox"
+msgid "Starting at:"
+msgstr "Sākot no:"
+
+#: src/contents/ui/TOTPDetailsForm.qml:79
+#, kde-format
+msgctxt "@label:chooser"
+msgid "Hash algorithm:"
+msgstr "Jaucējalgoritms:"
+
+#: src/contents/ui/TOTPDetailsForm.qml:86
+#, kde-format
+msgctxt "@option:radio"
+msgid "SHA-1"
+msgstr "SHA-1"
+
+#: src/contents/ui/TOTPDetailsForm.qml:98
+#, kde-format
+msgctxt "@option:radio"
+msgid "SHA-256"
+msgstr "SHA-256"
+
+#: src/contents/ui/TOTPDetailsForm.qml:110
+#, kde-format
+msgctxt "@option:radio"
+msgid "SHA-512"
+msgstr "SHA-512"
+
+#: src/contents/ui/UnlockAccounts.qml:25
+#, kde-format
+msgid "Failed to unlock your accounts"
+msgstr "Neizdevās atslēgt kontus"
+
+#: src/contents/ui/UnlockAccounts.qml:43
+#, kde-format
+msgid "Please provide the password to unlock your accounts"
+msgstr "Ievadiet paroli, lai atslēgtu kontus"
+
+#: src/contents/ui/UnlockAccounts.qml:61
+#, kde-format
+msgctxt "@action:button"
+msgid "Unlock"
+msgstr "Atslēgt"
+
+#: src/main.cpp:70
+#, kde-format
+msgctxt "@title"
+msgid "Keysmith"
+msgstr "Keysmith"
+
+#: src/main.cpp:73
+#, kde-format
+msgid "generate two-factor authentication (2FA) tokens"
+msgstr "ģenerē divfaktoru autentifikācijas (2FA) kodus"
+
+#: src/main.cpp:76
+#, kde-format
+msgid "Keysmith"
+msgstr "Keysmith"
+
+#: src/main.cpp:80
+#, kde-format
+msgid "© 2019 KDE Community"
+msgstr "© 2019 KDE kopiena"
