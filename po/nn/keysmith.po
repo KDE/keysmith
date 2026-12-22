@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: keysmith\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-25 01:20+0000\n"
-"PO-Revision-Date: 2026-09-19 16:43+0200\n"
+"PO-Revision-Date: 2026-12-15 20:01+0100\n"
 "Last-Translator: Karl Ove Hufthammer <karl@huftis.org>\n"
 "Language-Team: Norwegian Nynorsk <l10n-no@nuug.no>\n"
 "Language: nn\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.1\n"
+"X-Generator: Lokalize 27.03.70\n"
 "X-Environment: kde\n"
 "X-Accelerator-Marker: &\n"
 "X-Text-Markup: kde4\n"
@@ -180,12 +180,10 @@ msgid "Some accounts failed to load."
 msgstr "Klarte ikkje lasta inn alle kontoar."
 
 #: src/contents/ui/AccountsOverview.qml:45
-#, fuzzy, kde-format
-#| msgctxt "Button for removal of a single account"
-#| msgid "Delete account"
+#, kde-format
 msgctxt "@info:placeholder"
 msgid "Filter accounts…"
-msgstr "Slett konto"
+msgstr "Filtrer kontoar …"
 
 #: src/contents/ui/AccountsOverview.qml:178
 #, kde-format
@@ -201,10 +199,9 @@ msgid "Add Account"
 msgstr "Legg til konto"
 
 #: src/contents/ui/AccountsOverview.qml:197
-#, fuzzy, kde-format
-#| msgid "No accounts added"
+#, kde-format
 msgid "No accounts found"
-msgstr "Ingen kontoar er lagde til"
+msgstr "Fann ikkje nokon kontoar"
 
 #: src/contents/ui/AccountsOverview.qml:258
 #, kde-format
